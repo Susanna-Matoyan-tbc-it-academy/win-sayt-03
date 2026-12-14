@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Kamila &amp; Nohan — Wedding Invitation</title>
+  <meta name="description" content="We invite you to share with us the most important day of our lives.">
+  <meta name="theme-color" content="#4a0a18">
+
+  <script>document.documentElement.className = 'js' + (/[?&]nointro\b/.test(location.search) ? '' : ' intro-open');</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./index.css">
+    <script src="./skill.js" defer></script>
+  <script src="./index.js" defer></script>
+</head>
+<body>
+
+  <!-- ============ 0. INTRO: конверт ============ -->
+  <div class="intro" id="intro" role="dialog" aria-label="Wedding invitation">
+    <div class="intro__stage">
+      <p class="intro__names script">Kamila &amp; Nohan</p>
+      <button type="button" class="intro__seal" id="intro-seal" aria-label="Open the invitation">
+        <span class="intro__mono" aria-hidden="true">K&nbsp;·&nbsp;N</span>
+      </button>
+      <p class="intro__hint">Tap the seal to open</p>
+    </div>
+    <div class="intro__paper" aria-hidden="true">
+      <p class="intro__paper-names script">Kamila &amp; Nohan</p>
+      <p class="intro__paper-date">08 . 08 . 2035</p>
+    </div>
+  </div>
+
+  <!-- 3D silk background (drawn by silk.js) -->
+  <canvas id="silk" aria-hidden="true"></canvas>
+
+  <!-- ============ 1. HERO ============ -->
+  <header class="hero" id="top">
+    <div class="hero__stage">
+    <div class="hero__card">
+      <p class="hero__date">08 . 08 . 2035</p>
+      <h1 class="hero__names script">
+        <span class="hero__name hero__name--1">Kamila</span>
+        <span class="hero__amp">&amp;</span>
+        <span class="hero__name hero__name--2">Nohan</span>
+      </h1>
+      <p class="hero__text">We invite you to share with us the most important day of our lives</p>
+      <a class="btn" href="#rsvp">Confirm attendance</a>
+    </div>
+    <span class="deco deco--hero-tl" data-label="roses/hero-tl.svg"><img src="./Rous-01.png" alt=""></span>
+    <span class="deco deco--hero-tr" data-label="roses/hero-tr.svg"><img src="./Rous-02.png" alt=""></span>
+    <span class="deco deco--hero-bl" data-label="roses/hero-bl.svg"><img src="./Rous-03.png" alt=""></span>
+    <span class="deco deco--hero-br" data-label="roses/hero-br.svg"><img src="./Rous-04.png" alt=""></span>
+    </div>
+  </header>
+
+  <main class="paper">
+
+    <!-- ============ 2. OUR STORY ============ -->
+    <section class="section story" id="story">
+
+      <div class="container">
+        <h2 class="title script reveal">Our Story</h2>
+
+        <div class="story__list">
+          <article class="story__item reveal">
+            <figure class="polaroid polaroid--left">
+              <div class="ph" data-label="story-1.jpg · 600×750" style="--ar:4/5">
+                <img src="./photo01.jpeg" alt="Our first meeting" loading="lazy">
+              </div>
+              <span class="deco deco--story-1" data-label="silk/story-1.svg"><img src="./Rous-05.png" alt=""></span>
+            </figure>
+            <div class="story__text">
+              <span class="story__year">2018</span>
+              <h3 class="story__title">Our meeting</h3>
+              <p>We met completely by chance, but it became the beginning of our story.</p>
+            </div>
+          </article>
+
+          <article class="story__item story__item--rev reveal">
+            <figure class="polaroid polaroid--right">
+              <div class="ph" data-label="story-2.jpg · 600×750" style="--ar:4/5">
+                <img src="./photo02.jpeg" alt="The proposal" loading="lazy">
+              </div>
+
+            </figure>
+            <div class="story__text">
+              <span class="story__year">2023</span>
+              <h3 class="story__title">The proposal</h3>
+              <p>On this day you said “yes” and our journey continues…</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="divider slot" aria-hidden="true"><img src="./Rous-04.png" alt=""></div>
+      </div>
+    </section>
+
+    <!-- ============ 3. SCHEDULE ============ -->
+    <section class="section timing" id="timing">
+      <div class="container">
+        <h2 class="title script reveal">Day Schedule</h2>
+
+        <div class="silk-panel silk-panel--schedule reveal">
+        <ol class="timeline reveal">
+          <li class="timeline__item">
+            <span class="timeline__icon slot"><img src="./Rous-06.png" alt=""></span>
+            <span class="timeline__dot"></span>
+            <div class="timeline__body">
+              <time class="timeline__time">15:00</time>
+              <h3 class="timeline__title">Guest arrival</h3>
+              <p class="timeline__sub">Welcome reception</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__icon slot"><img src="./Rous-07.png" alt=""></span>
+            <span class="timeline__dot"></span>
+            <div class="timeline__body">
+              <time class="timeline__time">16:00</time>
+              <h3 class="timeline__title">Ceremony</h3>
+              <p class="timeline__sub">Wedding registration</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__icon slot"><img src="./Rous-08.png" alt=""></span>
+            <span class="timeline__dot"></span>
+            <div class="timeline__body">
+              <time class="timeline__time">17:00</time>
+              <h3 class="timeline__title">Photo session</h3>
+              <p class="timeline__sub">Photos with the newlyweds</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__icon slot"><img src="./Rous-09.png" alt=""></span>
+            <span class="timeline__dot"></span>
+            <div class="timeline__body">
+              <time class="timeline__time">18:30</time>
+              <h3 class="timeline__title">Banquet</h3>
+              <p class="timeline__sub">Festive dinner</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__icon slot"><img src="./Rous-10.png" alt=""></span>
+            <span class="timeline__dot"></span>
+            <div class="timeline__body">
+              <time class="timeline__time">23:00</time>
+              <h3 class="timeline__title">After-party</h3>
+              <p class="timeline__sub">Dancing and fun</p>
+            </div>
+          </li>
+        </ol>
+    
+        </div>
+
+      
+      </div>
+    </section>
+
+    <!-- ============ 4. VENUE ============ -->
+    <section class="section venue" id="venue">
+   
+      <div class="container">
+        <h2 class="title script reveal">Venue</h2>
+        <div class="venue__card reveal">
+          <div class="venue__frame">
+            <div class="ph venue__photo" data-label="venue.jpg · 1400×900" style="--ar:3/2">
+              <img src="./Restoran.jpeg" alt="Wedding venue" loading="lazy">
+            </div>
+
+          </div>
+          <div class="venue__info silk-panel">
+            <p class="venue__name">Venue name</p>
+            <p class="venue__address">City, street, building</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. DRESS CODE ============ -->
+    <section class="section palette" id="palette">
+      <div class="container">
+        <h2 class="title script reveal">Dress Code</h2>
+
+        <ul class="palette__list">
+          <li class="swatch reveal">
+            <div class="ph swatch__img" data-label="palette-1 · 300×300" style="--ar:1/1"><img src="./burgundi.jpeg" alt="" loading="lazy"></div>
+            <div class="swatch__body"><h3>Burgundy</h3><p>Lightness and elegance</p></div>
+          </li>
+          <li class="swatch reveal">
+            <div class="ph swatch__img" data-label="palette-2 · 300×300" style="--ar:1/1"><img src="./burgundi-01.jpeg" alt="" loading="lazy"></div>
+            <div class="swatch__body"><h3>Marsala</h3><p>Warm light and refinement</p></div>
+          </li>
+          <li class="swatch reveal">
+            <div class="ph swatch__img" data-label="palette-3 · 300×300" style="--ar:1/1"><img src="./burgundi-03.jpeg" alt="" loading="lazy"></div>
+            <div class="swatch__body"><h3>Sangria</h3><p>Natural and noble</p></div>
+          </li>
+          <li class="swatch reveal">
+            <div class="ph swatch__img" data-label="palette-4 · 300×300" style="--ar:1/1"><img src="./burgundi-04.jpeg" alt="" loading="lazy"></div>
+            <div class="swatch__body"><h3>Ruby</h3><p>Depth and style</p></div>
+          </li>
+          <li class="swatch reveal">
+            <div class="ph swatch__img" data-label="palette-5 · 300×300" style="--ar:1/1"><img src="./burgundi-05.jpeg" alt="" loading="lazy"></div>
+            <div class="swatch__body"><h3>Carmine</h3><p>A festive accent</p></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 6. GALLERY ============ -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <h2 class="title script reveal">Gallery</h2>
+
+        <div class="gallery__grid">
+          <div class="gallery__row gallery__row--a reveal">
+            <div class="gal">
+              <div class="ph" data-label="gallery-1 · 700×900"><img src="./photo03.jpeg" alt="" loading="lazy"></div>
+              <span class="deco deco--gallery-1" data-label="silk/gallery-1.svg"><img src="img/silk/gallery-1.svg" alt=""></span>
+            </div>
+            <div class="gal">
+              <div class="ph" data-label="gallery-2 · 700×900"><img src="./photo04.jpeg" alt="" loading="lazy"></div>
+            </div>
+          </div>
+          <div class="gallery__row gallery__row--b reveal">
+            <div class="gal">
+              <div class="ph" data-label="gallery-3 · 600×900"><img src="./photo05.jpeg" alt="" loading="lazy"></div>
+            </div>
+            <div class="gal">
+              <div class="ph" data-label="gallery-4 · 700×900"><img src="./photo06.jpeg" alt="" loading="lazy"></div>
+              <span class="deco deco--gallery-4" data-label="silk/gallery-4.svg"><img src="img/silk/gallery-4.svg" alt=""></span>
+            </div>
+          </div>
+          <div class="gallery__row gallery__row--c reveal">
+            <div class="gal">
+              <div class="ph" data-label="gallery-5 · 1400×900"><img src="./photo7.jpeg" alt="" loading="lazy"></div>
+              <span class="deco deco--gallery-5" data-label="silk/gallery-5.svg"><img src="img/silk/gallery-5.svg" alt=""></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7. WISHES ============ -->
+    <section class="section wishes" id="wishes">
+      <div class="container">
+        <h2 class="title script reveal">Wishes</h2>
+        <div class="wishes__card silk-panel reveal">
+          <span class="wishes__sprig slot" aria-hidden="true"><img src="./Rous-04.png" alt=""></span>
+          <p>The most important thing for us is your presence! But if you would like to give us a gift, we would be happy with a contribution to our journey together.</p>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 8. RSVP ============ -->
+    <section class="section rsvp" id="rsvp">
+      <div class="container">
+        <h2 class="title script reveal">Guest Form</h2>
+
+        <div class="rsvp__card reveal">
+    
+   
+          <p class="rsvp__deadline">Please reply by 01.07.2035</p>
+
+          <form id="rsvp-form" class="rsvp__form" novalidate>
+            <div class="field">
+              <label class="field__label" for="guest-name">Name</label>
+              <input class="input" id="guest-name" name="name" type="text" placeholder="Your name" autocomplete="name" required>
+              <p class="field__error" id="name-error" role="alert" hidden>Please enter your name</p>
+            </div>
+
+            <fieldset class="field field--radios">
+              <legend class="field__label">Will you attend?</legend>
+              <label class="radio">
+                <input type="radio" name="attending" value="yes" checked>
+                <span class="radio__mark"></span>
+                <span class="radio__text">Yes, with pleasure!</span>
+              </label>
+              <label class="radio">
+                <input type="radio" name="attending" value="no">
+                <span class="radio__mark"></span>
+                <span class="radio__text">Regretfully, no</span>
+              </label>
+            </fieldset>
+
+            <div class="field" id="guests-field">
+              <span class="field__label" id="guests-label">Number of guests</span>
+              <div class="stepper" role="group" aria-labelledby="guests-label">
+                <button type="button" class="stepper__btn" data-step="-1" aria-label="Decrease">−</button>
+                <input class="stepper__value" id="guests-count" name="guests" type="text" value="1" readonly inputmode="numeric" aria-live="polite">
+                <button type="button" class="stepper__btn" data-step="1" aria-label="Increase">+</button>
+              </div>
+            </div>
+
+            <button class="btn btn--block" type="submit" id="rsvp-submit">Confirm</button>
+            <p class="field__error field__error--form" id="form-error" role="alert" hidden></p>
+
+          </form>
+
+          <div class="rsvp__done" id="rsvp-done" hidden>
+
+            <p class="rsvp__done-title script" id="done-title">Thank you!</p>
+            <p class="rsvp__done-text" id="done-text"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 9. FLOWER + COUNTDOWN ============ -->
+    <section class="finale" id="countdown">
+
+
+      <div class="finale__flower slot" aria-hidden="true">
+        <img src="./Rous-03.png" alt="">
+      </div>
+
+      <div class="finale__dark">
+        <div class="container finale__inner">
+          <h2 class="finale__title script reveal">Time left until we meet...</h2>
+
+          <div class="count reveal" role="timer" aria-live="off">
+            <div class="count__item">
+              <span class="count__num" id="cd-days">0</span>
+              <span class="count__label" id="cd-days-l">days</span>
+            </div>
+            <div class="count__item">
+              <span class="count__num" id="cd-hours">00</span>
+              <span class="count__label" id="cd-hours-l">hours</span>
+            </div>
+            <div class="count__item">
+              <span class="count__num" id="cd-minutes">00</span>
+              <span class="count__label" id="cd-minutes-l">minutes</span>
+            </div>
+            <div class="count__item">
+              <span class="count__num" id="cd-seconds">00</span>
+              <span class="count__label" id="cd-seconds-l">seconds</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+  /* конверт: нажатие -> письмо выезжает -> разворачивается на весь экран -> сайт */
+  (() => {
+    const root = document.documentElement;
+    const intro = document.getElementById('intro');
+    const seal = document.getElementById('intro-seal');
+    if (!intro || !seal || !root.classList.contains('intro-open')) { if (intro) intro.hidden = true; return; }
+
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const k = reduce ? 0.05 : 1;           // тайминги: короче при reduced-motion
+
+    // нет фото конверта -> рисуем печать средствами CSS
+    const probe = new Image();
+    probe.onerror = () => intro.classList.add('no-photo');
+    probe.src = 'img/envelope.jpg';
+
+    let opened = false;
+    const open = () => {
+      if (opened) return;
+      opened = true;
+      intro.classList.add('is-open');                                   // печать гаснет
+      setTimeout(() => intro.classList.add('is-rise'), 450 * k);        // письмо выезжает
+      setTimeout(() => intro.classList.add('is-expand'), 1900 * k);     // раскрывается на весь экран
+      setTimeout(() => {                                                // плавно открывается сайт
+        intro.classList.add('is-fade');
+        root.classList.remove('intro-open');
+      }, 2950 * k);
+      setTimeout(() => { intro.hidden = true; }, 3750 * k);
+    };
+
+    seal.addEventListener('click', open);
+    seal.focus({ preventScroll: true });
+  })();
+  </script>
+
+</body>
+</html>
